@@ -539,10 +539,44 @@
         <h2>Scripts</h2>
 
         <p id="kanji-and-kana">Modern Japanese uses a combination of kanji, hiragana, and katakana. These scripts have different linguistic functions and present different accessibility challenges for different users.</p>
+        <p>
+          The choice of script corresponds loosely to the lexical strata
+          (see <a href="#lexical-strata"></a>). Sino-Japanese words are
+          mostly written in kanji, and loanwords in katakana. Native
+          words are typically written in kanji when they are content
+          words, such as nouns and verb stems, and in hiragana when they
+          are grammatical elements, such as particles, auxiliary verbs,
+          and inflectional endings. There are many exceptions. Some
+          Sino-Japanese words are customarily written in hiragana, such as
+          <span lang="ja">もちろん</span> (<span lang="ja">勿論</span>,
+          "of course"), and texts for children write Sino-Japanese words
+          in hiragana when their kanji have not yet been learned, such as
+          <span lang="ja">がっこう</span> (<span lang="ja">学校</span>,
+          "school"). Writing a Sino-Japanese word in hiragana removes the
+          visual cue that distinguishes it from its homophones.
+        </p>
         <section id="1-kanji">
           <h2>Kanji</h2>
-          <p>In compulsory education, children learn 2136 kanji characters (<a href="https://www.google.com/url?q=https://en.wikipedia.org/wiki/J%25C5%258Dy%25C5%258D_kanji&amp;sa=D&amp;source=editors&amp;ust=1795218048567212&amp;usg=AOvVaw2Rl-SLuBgaZ_2eZgoEcFR4">the jōyō kanji set</a>) defined by the Japanese government. Beyond compulsory education, there is no official list of additional characters to learn. However, the standard Japanese coded character set, <a href="https://www.google.com/url?q=https://en.wikipedia.org/wiki/JIS_X_0213&amp;sa=D&amp;source=editors&amp;ust=1795218048567412&amp;usg=AOvVaw2g2cqK8RKXOZrmoKM_YSAv">JIS X 0213</a>, contains 10,050 kanji characters. Although most of these characters occur infrequently and readers are not expected to know all of them, newspapers, books, personal names, place names, and specialized documents regularly use several thousand kanji outside the <em>jōyō</em> kanji set. Some Japanese readers therefore cannot recognize or read such characters without assistance.</p>
+          <p>In compulsory education, children learn 2136 kanji characters (<a href="https://en.wikipedia.org/wiki/J%C5%8Dy%C5%8D_kanji">the jōyō kanji set</a>) defined by the Japanese government. Beyond compulsory education, there is no official list of additional characters to learn. However, the standard Japanese coded character set, <a href="https://en.wikipedia.org/wiki/JIS_X_0213">JIS X 0213</a>, contains 10,050 kanji characters. Although most of these characters occur infrequently and readers are not expected to know all of them, newspapers, books, personal names, place names, and specialized documents regularly use several thousand kanji outside the <em>jōyō</em> kanji set. Some Japanese readers therefore cannot recognize or read such characters without assistance.</p>
           <p>Thus, the readability of Japanese text depends on whether readers are familiar with the kanji being used. Reading aids are therefore important for many users, including children, people with dyslexia, language learners, and readers encountering uncommon characters.</p>
+          <p>
+            In addition, most kanji have more than one reading. A kanji
+            typically has one or more Sino-Japanese readings
+            (<span lang="ja">音読み</span>, <i lang="ja-Latn">on'yomi</i>),
+            reflecting pronunciations borrowed from Chinese at different
+            periods, and one or more native Japanese readings
+            (<span lang="ja">訓読み</span>, <i lang="ja-Latn">kun'yomi</i>).
+            For example, <span lang="ja">生</span> is read
+            <i lang="ja-Latn">sei</i> in <span lang="ja">生活</span> ("life"),
+            <i lang="ja-Latn">shō</i> in <span lang="ja">一生</span> ("lifetime"),
+            <i lang="ja-Latn">i(kiru)</i> in <span lang="ja">生きる</span> ("to live"),
+            <i lang="ja-Latn">u(mareru)</i> in <span lang="ja">生まれる</span> ("to be born"),
+            and <i lang="ja-Latn">nama</i> in <span lang="ja">生</span> ("raw").
+            The correct reading usually depends on the word and the
+            context. Knowing a kanji therefore does not guarantee knowing
+            how to read it in a given word, and text-to-speech systems may
+            choose an incorrect reading.
+          </p>
         </section>
         <section id="2-kana">
           <h2>Kana</h2>
@@ -603,7 +637,7 @@
           <p>Note: The Shogakukan World J Literature Library, a Japanese digital collection of world classics for children, provides several levels of ruby depending on the reader's proficiency, demonstrating that ruby quantity need not be limited to a simple on/off choice.</p>
           <p>Ruby annotations themselves can also create accessibility barriers. Some readers have difficulty distinguishing ruby annotations from its base text, while others, including some people with low vision, find conventional ruby annotations too small to read comfortably. Allowing users to adjust the size and color of ruby annotations, or to choose other alternative presentations, can substantially improve readability.</p>
           <p>Unlike ordinary text, ruby annotations form a parallel annotation associated with the base text rather than a simple sequence of characters. This means that Japanese text cannot always be regarded as a simple sequence of characters.</p>
-          <p>Note: See <a href="https://www.google.com/url?q=https://www.w3.org/TR/ruby-tts-req/&amp;sa=D&amp;source=editors&amp;ust=1795218048571745&amp;usg=AOvVaw2InKpMeJPgwch5a4v14FBd">“Text-to-Speech Rendering of Electronic Documents Containing Ruby: User Requirements (W3C DNote)”</a>.</p>
+          <p>Note: See <a href="https://www.w3.org/TR/ruby-tts-req/">“Text-to-Speech Rendering of Electronic Documents Containing Ruby: User Requirements (W3C DNote)”</a>.</p>
         </section>
       </section>
 
