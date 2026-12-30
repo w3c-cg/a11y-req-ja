@@ -728,6 +728,95 @@
 
       <section id="spacing">
         <h2>Spacing</h2>
+
+        <section id="character-spacing">
+          <h2>Character Spacing</h2>
+
+          <p>
+            Kanji and kana are designed to fit square character frames of
+            the same size. Since the introduction of movable-type printing,
+            the standard practice for Japanese body text has been solid
+            setting (<span lang="ja">ベタ組</span>,
+            <i lang="ja-Latn">beta-gumi</i>), in which these frames are
+            placed next to each other without intervening space, as
+            described in <a href="https://www.w3.org/TR/jlreq/">Requirements for Japanese Text Layout</a> (JLREQ). In other words, the default spacing between
+            characters is zero.
+          </p>
+        </section>
+
+        <section id="word-spacing">
+          <h2>Word Spacing</h2>
+
+          <p>
+            Japanese has no spaces between words. Traditional Japanese
+            writing did not use spaces to separate units of text, and
+            neither movable-type printing nor Japanese typewriters, which
+            placed characters on a grid, introduced such a practice. In
+            ordinary text
+            written in kanji and kana, the alternation of the two scripts
+            serves as a natural cue to the boundaries between units.
+          </p>
+
+          <p>
+            Where spaces are used, they separate
+            <span lang="ja-Latn">bunsetsu</span> or larger units rather
+            than words. Such spacing is mostly limited to texts written
+            primarily in kana, such as those for early elementary school
+            grades, although it has been reported to be important for
+            accessibility, especially for readers with dyslexia (see
+            <a href="#unspaced-text-and-line-breaks-within-bunsetsu"></a>).
+          </p>
+
+          <p>
+            Requirements concerning word spacing therefore cannot be
+            applied to Japanese as they stand (see also
+            <a href="#word-formation"></a>).
+          </p>
+        </section>
+
+        <section id="line-spacing">
+          <h2>Line Spacing</h2>
+
+          <p>
+            JLREQ recommends that the line gap, the space between adjacent
+            lines, be set between half the character size and the full
+            character size. In Japanese, ruby annotations are placed in
+            the line gap (see <a href="#ruby-annotations"></a>). When ruby
+            is present, the line gap is not changed but is kept constant,
+            so the line gap must be large enough to accommodate it.
+          </p>
+        </section>
+
+        <section id="line-length">
+          <h2>Line Length</h2>
+
+          <p>
+            Japanese line length is measured in characters. For
+            readability, JLREQ gives a maximum of about 52 characters per
+            line in vertical writing and 40 characters per line in
+            horizontal writing, and recommends multiple columns when the
+            page is too wide for these limits.
+          </p>
+        </section>
+
+        <section id="paragraph-indentation-and-spacing">
+          <h2>Paragraph Indentation and Spacing</h2>
+
+          <p>
+            The beginning of a paragraph is indicated by indenting its
+            first line, in principle by one full-width space, as
+            described in JLREQ. In plain text, this indent is usually
+            represented by U+3000 IDEOGRAPHIC SPACE (<span lang="ja">　</span>).
+            Japanese text does not traditionally use
+            spacing between paragraphs. Spacing between paragraphs is now
+            common on the Web, but it is a relatively recent practice.
+          </p>
+
+          <p>
+            The absence of this convention does not imply that spacing
+            between paragraphs is of no benefit to readers.
+          </p>
+        </section>
       </section>
     </section>
     <section id="accessibility-requirements-for-japanese-text">
