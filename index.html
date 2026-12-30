@@ -534,25 +534,52 @@
     </section>
     <section id="japanese-writing-system">
       <h2>Accessibility-Relevant Characteristics of the Japanese Writing System</h2>
-    </section>
-    <section id="accessibility-relevant-characteristics-of-japanese">
-      <h2>Accessibility-Relevant Characteristics of Japanese</h2>
-      <p>The following characteristics of Japanese have significant implications for accessibility.</p>
-      <section id="kanji-and-kana">
-        <h2>Kanji and Kana</h2>
-        <p>Modern Japanese uses a combination of kanji, hiragana, and katakana. These scripts have different linguistic functions and present different accessibility challenges for different users.</p>
+
+      <section id="scripts">
+        <h2>Scripts</h2>
+
+        <p id="kanji-and-kana">Modern Japanese uses a combination of kanji, hiragana, and katakana. These scripts have different linguistic functions and present different accessibility challenges for different users.</p>
         <section id="1-kanji">
-          <h2>1) Kanji</h2>
+          <h2>Kanji</h2>
           <p>In compulsory education, children learn 2136 kanji characters (<a href="https://www.google.com/url?q=https://en.wikipedia.org/wiki/J%25C5%258Dy%25C5%258D_kanji&amp;sa=D&amp;source=editors&amp;ust=1795218048567212&amp;usg=AOvVaw2Rl-SLuBgaZ_2eZgoEcFR4">the jōyō kanji set</a>) defined by the Japanese government. Beyond compulsory education, there is no official list of additional characters to learn. However, the standard Japanese coded character set, <a href="https://www.google.com/url?q=https://en.wikipedia.org/wiki/JIS_X_0213&amp;sa=D&amp;source=editors&amp;ust=1795218048567412&amp;usg=AOvVaw2g2cqK8RKXOZrmoKM_YSAv">JIS X 0213</a>, contains 10,050 kanji characters. Although most of these characters occur infrequently and readers are not expected to know all of them, newspapers, books, personal names, place names, and specialized documents regularly use several thousand kanji outside the <em>jōyō</em> kanji set. Some Japanese readers therefore cannot recognize or read such characters without assistance.</p>
           <p>Thus, the readability of Japanese text depends on whether readers are familiar with the kanji being used. Reading aids are therefore important for many users, including children, people with dyslexia, language learners, and readers encountering uncommon characters.</p>
         </section>
         <section id="2-kana">
-          <h2>2) Kana</h2>
+          <h2>Kana</h2>
           <p>Some readers experience difficulty reading kana, including both hiragana and katakana. The nature and severity of these difficulties vary among individuals. For these readers, text written primarily in kana can present additional reading challenges.</p>
         </section>
+
+        <section id="user-perceived-characters">
+          <h2>User-Perceived Characters</h2>
+          <p>In Japanese, user-perceived characters are well represented by Unicode extended grapheme clusters. Consequently, this document uses extended grapheme clusters as the basis for character-level accessibility requirements.</p>
+          <p>Note: Emoji require special consideration and are not discussed in this document yet.</p>
+        </section>
       </section>
+
+      <section id="vertical-and-horizontal-writing">
+        <h2>Vertical and Horizontal Writing</h2>
+
+        <p>Japanese is commonly written in both vertical and horizontal directions. Books, newspapers, and literary works are often published vertically, while web pages, technical documents, and many digital publications are commonly presented horizontally.</p>
+        <p>While many readers can read both writing directions without difficulty, some readers find vertical text substantially more difficult to read than horizontal text. Reports from Japanese accessibility organizations and readers with dyslexia indicate that vertical writing may present a significant accessibility barrier.  A much smaller number of readers report the opposite preference.</p>
+
+        <section id="scroll-direction">
+          <h2>Scroll Direction</h2>
+          <p>Much web content is presented as a continuous scrolling document rather than as a sequence of discrete pages. The <em>scroll direction</em> is the physical direction in which users move through the content, typically either vertically or horizontally.</p>
+          <p>In Japanese, the scroll direction depends on the writing mode. Horizontal writing is normally presented using vertical scrolling, whereas vertical writing is normally presented using horizontal scrolling.</p>
+          <p>As a result, the meaning of the upward and downward navigation keys or buttons may differ between writing modes if they are interpreted as commands for moving forward or backward through the content rather than simply moving in a physical direction. This behavior is natural for sighted users, who can readily determine the writing mode visually.</p>
+          <p>Blind users and some users with severe low vision, however, cannot determine whether content is presented horizontally or vertically. They therefore benefit from navigation controls whose meaning remains consistent regardless of the writing mode.</p>
+        </section>
+
+        <section id="page-progression-direction">
+          <h2>Page Progression Direction</h2>
+          <p>Some web content (most notably EPUB publications) is presented as a sequence of discrete pages. The <em>page progression direction</em> specifies whether the pages are ordered from left to right or from right to left.  As described in Japanese Layout Requirements (JLREQ), the page progression direction in Japanese depends on the writing mode. In horizontal writing, pages progress from left to right, whereas in vertical writing they progress from right to left. As a result, the meaning of the leftward and rightward navigation keys or buttons differs between writing modes. That is, “rightward” means “next page” for horizontal writing, but it means “previous page” in vertical writing.  This is natural for sighted users, who can readily determine the writing mode visually.</p>
+          <p>Blind users and some users with severe low vision, however, cannot determine whether content is presented horizontally or vertically. They therefore benefit from navigation controls whose meaning remains consistent regardless of the writing mode.</p>
+        </section>
+      </section>
+
       <section id="unspaced-text-and-line-breaks-within-bunsetsu">
-        <h2>Unspaced text and line breaks within <span lang="ja-Latn">bunsetsu</span></h2>
+        <h2><span lang="ja-Latn">Bunsetsu</span> Separation and Line Breaking</h2>
+
         <p>Japanese presents two related challenges for some readers. First, text is normally written without spaces between <span lang="ja-Latn">bunsetsu</span>. Second, Japanese line-breaking rules generally allow line breaks within <span lang="ja-Latn">bunsetsu</span>. Both make it harder to perceive <span lang="ja-Latn">bunsetsu</span> as coherent units, especially in kana-dominant text.</p>
         <p>Since spaces do not mark <span lang="ja-Latn">bunsetsu</span> boundaries, readers often rely on the alternation of kanji and kana to recognize <span lang="ja-Latn">bunsetsu</span> boundaries. When text contains a high proportion of kana, these visual cues become weaker, making segmentation more difficult.</p>
         <p>The absence of explicit <span lang="ja-Latn">bunsetsu</span> boundaries can present a major obstacle for some readers, especially those who experience reading difficulties. Providing automatic <span lang="ja-Latn">bunsetsu</span> segmentation or allowing users to insert spaces between <span lang="ja-Latn">bunsetsu</span> can significantly improve readability for these readers.</p>
@@ -561,36 +588,27 @@
         <p><strong>Note</strong>: Modern Korean differs from Japanese in two important respects. First, Chinese characters are now used only rarely in ordinary text, and Hangul is the dominant writing system. Second, spaces between eojeol (Korean syntactic words) are mandatory in standard orthography. However, Korean line-breaking rules still allow line breaks within an eojeol. Thus, unlike Japanese, Korean readers are not required to infer eojeol boundaries from the writing system itself, although line breaks may still interrupt an eojeol.</p>
         <p><strong>Note:</strong> Japanese Braille provides an instructive contrast. Since Braille does not use kanji, it employs standardized spacing between <span lang="ja-Latn">bunsetsu</span> as part of its orthography. This makes <span lang="ja-Latn">bunsetsu</span> boundaries explicit, reducing the need for readers to infer segmentation from visual cues such as the alternation of kanji and kana.</p>
       </section>
-      <section id="vertical-and-horizontal-writing">
-        <h2>Vertical and Horizontal Writing</h2>
-        <p>Japanese is commonly written in both vertical and horizontal directions. Books, newspapers, and literary works are often published vertically, while web pages, technical documents, and many digital publications are commonly presented horizontally.</p>
-        <p>While many readers can read both writing directions without difficulty, some readers find vertical text substantially more difficult to read than horizontal text. Reports from Japanese accessibility organizations and readers with dyslexia indicate that vertical writing may present a significant accessibility barrier.  A much smaller number of readers report the opposite preference.</p>
+
+      <section id="punctuation">
+        <h2>Punctuation</h2>
       </section>
-      <section id="scroll-direction">
-        <h2>Scroll direction</h2>
-        <p>Much web content is presented as a continuous scrolling document rather than as a sequence of discrete pages. The <em>scroll direction</em> is the physical direction in which users move through the content, typically either vertically or horizontally.</p>
-        <p>In Japanese, the scroll direction depends on the writing mode. Horizontal writing is normally presented using vertical scrolling, whereas vertical writing is normally presented using horizontal scrolling.</p>
-        <p>As a result, the meaning of the upward and downward navigation keys or buttons may differ between writing modes if they are interpreted as commands for moving forward or backward through the content rather than simply moving in a physical direction. This behavior is natural for sighted users, who can readily determine the writing mode visually.</p>
-        <p>Blind users and some users with severe low vision, however, cannot determine whether content is presented horizontally or vertically. They therefore benefit from navigation controls whose meaning remains consistent regardless of the writing mode.</p>
+
+      <section id="reading-aids">
+        <h2>Reading Aids</h2>
+
+        <section id="ruby-annotations">
+          <h2>Ruby Annotations</h2>
+          <p>Ruby annotations provide pronunciation or other explanatory information associated with base text. In Japanese, they are most commonly used to indicate the pronunciation of kanji.</p>
+          <p>The need for ruby annotations varies considerably among individuals. Some readers require ruby for nearly all kanji, while others need it only for unfamiliar or difficult characters. The amount of ruby required varies considerably among individuals.</p>
+          <p>Note: The Shogakukan World J Literature Library, a Japanese digital collection of world classics for children, provides several levels of ruby depending on the reader's proficiency, demonstrating that ruby quantity need not be limited to a simple on/off choice.</p>
+          <p>Ruby annotations themselves can also create accessibility barriers. Some readers have difficulty distinguishing ruby annotations from its base text, while others, including some people with low vision, find conventional ruby annotations too small to read comfortably. Allowing users to adjust the size and color of ruby annotations, or to choose other alternative presentations, can substantially improve readability.</p>
+          <p>Unlike ordinary text, ruby annotations form a parallel annotation associated with the base text rather than a simple sequence of characters. This means that Japanese text cannot always be regarded as a simple sequence of characters.</p>
+          <p>Note: See <a href="https://www.google.com/url?q=https://www.w3.org/TR/ruby-tts-req/&amp;sa=D&amp;source=editors&amp;ust=1795218048571745&amp;usg=AOvVaw2InKpMeJPgwch5a4v14FBd">“Text-to-Speech Rendering of Electronic Documents Containing Ruby: User Requirements (W3C DNote)”</a>.</p>
+        </section>
       </section>
-      <section id="page-progression-direction">
-        <h2>Page progression direction</h2>
-        <p>Some web content (most notably EPUB publications) is presented as a sequence of discrete pages. The <em>page progression direction</em> specifies whether the pages are ordered from left to right or from right to left.  As described in Japanese Layout Requirements (JLREQ), the page progression direction in Japanese depends on the writing mode. In horizontal writing, pages progress from left to right, whereas in vertical writing they progress from right to left. As a result, the meaning of the leftward and rightward navigation keys or buttons differs between writing modes. That is, “rightward” means “next page” for horizontal writing, but it means “previous page” in vertical writing.  This is natural for sighted users, who can readily determine the writing mode visually.</p>
-        <p>Blind users and some users with severe low vision, however, cannot determine whether content is presented horizontally or vertically. They therefore benefit from navigation controls whose meaning remains consistent regardless of the writing mode.</p>
-      </section>
-      <section id="ruby-annotations">
-        <h2>Ruby Annotations</h2>
-        <p>Ruby annotations provide pronunciation or other explanatory information associated with base text. In Japanese, they are most commonly used to indicate the pronunciation of kanji.</p>
-        <p>The need for ruby annotations varies considerably among individuals. Some readers require ruby for nearly all kanji, while others need it only for unfamiliar or difficult characters. The amount of ruby required varies considerably among individuals.</p>
-        <p>Note: The Shogakukan World J Literature Library, a Japanese digital collection of world classics for children, provides several levels of ruby depending on the reader's proficiency, demonstrating that ruby quantity need not be limited to a simple on/off choice.</p>
-        <p>Ruby annotations themselves can also create accessibility barriers. Some readers have difficulty distinguishing ruby annotations from its base text, while others, including some people with low vision, find conventional ruby annotations too small to read comfortably. Allowing users to adjust the size and color of ruby annotations, or to choose other alternative presentations, can substantially improve readability.</p>
-        <p>Unlike ordinary text, ruby annotations form a parallel annotation associated with the base text rather than a simple sequence of characters. This means that Japanese text cannot always be regarded as a simple sequence of characters.</p>
-        <p>Note: See <a href="https://www.google.com/url?q=https://www.w3.org/TR/ruby-tts-req/&amp;sa=D&amp;source=editors&amp;ust=1795218048571745&amp;usg=AOvVaw2InKpMeJPgwch5a4v14FBd">“Text-to-Speech Rendering of Electronic Documents Containing Ruby: User Requirements (W3C DNote)”</a>.</p>
-      </section>
-      <section id="user-perceived-characters">
-        <h2>User-Perceived Characters</h2>
-        <p>In Japanese, user-perceived characters are well represented by Unicode extended grapheme clusters. Consequently, this document uses extended grapheme clusters as the basis for character-level accessibility requirements.</p>
-        <p>Note: Emoji require special consideration and are not discussed in this document yet.</p>
+
+      <section id="spacing">
+        <h2>Spacing</h2>
       </section>
     </section>
     <section id="accessibility-requirements-for-japanese-text">
