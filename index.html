@@ -57,92 +57,99 @@
     <section id="japanese-language">
       <h2>Accessibility-Relevant Characteristics of the Japanese Language</h2>
 
-      <p>The following list introduces selected linguistic
-    characteristics of Japanese that have implications for
-    accessibility. It is not intended to provide a comprehensive
-    description of Japanese grammar.  The examples are intended to
-    help readers unfamiliar with Japanese understand these
-    characteristics and compare them with those of other languages.
+      <p>The following subsections introduce selected linguistic
+        characteristics of Japanese that have implications for
+        accessibility. They are not intended to provide a comprehensive
+        description of Japanese grammar. The subsections follow the
+        aspects commonly used in describing a language: sounds,
+        vocabulary, word formation, sentence structure, and language
+        use. The examples are intended to help readers unfamiliar with
+        Japanese understand these characteristics and compare them with
+        those of other languages.
       </p>
 
-      <ul>
-	<li id="bunsetsu">
-	  <p><strong><span lang="ja-Latn">Bunsetsu</span> as a linguistic unit</strong></p>
+      <section id="phonology-and-prosody">
+        <h2>Phonology and Prosody</h2>
 
-	  <p>Japanese has a grammatical unit called <em lang="ja-Latn"><span lang="ja-Latn">bunsetsu</span></em>,
-        which typically consists of a lexical element followed by zero
-        or more grammatical elements, such as particles and auxiliary
-        elements.
-	  </p>
+        <section id="mora">
+          <h2>Mora as a Phonological Unit</h2>
 
-	  <p>For example, the Japanese sentence meaning "Tom bought a
-        book yesterday" consists of four <span lang="ja-Latn">bunsetsu</span>:
-	  </p>
+          <p>
+            The mora is an important unit of Japanese phonological
+            structure and rhythm. It is distinct from the syllable.
+          </p>
 
-	  <ul>
+          <p>
+            For example, the Japanese word
+            <span lang="ja">きって</span>
+            (<i lang="ja-Latn">kitte</i>, meaning "postage stamp") has two syllables
+            but three morae:
+          </p>
+
+          <ul>
+            <li><span lang="ja">き</span> — <i lang="ja-Latn">ki</i></li>
             <li>
-              <span lang="ja">トムは</span> (<i lang="ja-Latn">Tom-wa</i>)
-              — Tom + topic marker
+              <span lang="ja">っ</span>
+              — the first part of the doubled consonant
             </li>
-            <li>
-              <span lang="ja">昨日</span> (<i lang="ja-Latn">kinō</i>)
-              — yesterday
-            </li>
-            <li>
-              <span lang="ja">本を</span> (<i lang="ja-Latn">hon-o</i>)
-              — book + object marker
-            </li>
-            <li>
-              <span lang="ja">買った</span> (<i lang="ja-Latn">katta</i>)
-              — bought
-            </li>
-	  </ul>
+            <li><span lang="ja">て</span> — <i lang="ja-Latn">te</i></li>
+          </ul>
 
-	  <p>Although some of these units contain more than one
-        grammatical element, each forms a relatively coherent unit in
-        reading.  For certain accessibility purposes, such as text
-        segmentation and synchronized highlighting during speech
-        rendering, <span lang="ja-Latn">bunsetsu</span> may be more appropriate than individual
-        words.
-	  </p>
-	</li>
+          <p>
+            Similarly, the word <span lang="ja">ほん</span>
+            (<i lang="ja-Latn">hon</i>, meaning "book") has one syllable but two morae.
+          </p>
 
-	<li id="agglutinative-morphology">
-	  <p><strong>Agglutinative morphology</strong></p>
+          <p>
+            Phonological units relevant to reading acquisition and
+            reading difficulties in Japanese are therefore not
+            necessarily the same as those relevant to other languages.
+          </p>
+        </section>
+      </section>
 
-	  <p>Japanese is an agglutinative language. Grammatical
-        information can be expressed by attaching a sequence of
-        grammatical elements to a lexical stem.
-	  </p>
+      <section id="lexical-strata">
+        <h2>Lexical Strata</h2>
+      </section>
 
-	  <p>For example,
-        <span lang="ja">食べさせられなかった</span>
-        (<i lang="ja-Latn">tabesaserarenakatta</i>) can mean "was not made to eat."
-        It contains elements expressing eating, causation,
-        passive voice, negation, and past tense.
-	  </p>
+      <section id="word-formation">
+        <h2>Word Formation</h2>
 
-	  <p>What requires several separate words in English can thus
-        be expressed as a single extended morphological construction
-        in Japanese. Consequently, the word is not necessarily a
-        comparable unit across languages.
-	  </p>
-	</li>
+        <p id="agglutinative-morphology">Japanese is an agglutinative
+          language. Grammatical information can be expressed by
+          attaching a sequence of grammatical elements to a lexical
+          stem.
+        </p>
 
-	<li id="case-marking-and-word-order">
-	  <p><strong>Case marking by particles and relatively flexible
-        word order</strong>
-	  </p>
+        <p>For example,
+          <span lang="ja">食べさせられなかった</span>
+          (<i lang="ja-Latn">tabesaserarenakatta</i>) can mean "was not made to eat."
+          It contains elements expressing eating, causation,
+          passive voice, negation, and past tense.
+        </p>
 
-	  <p>Japanese uses particles following noun phrases to
-        indicate their grammatical relationships to the predicate.
-        The interpretation of a sentence therefore depends less on the
-        order of noun phrases than it does in English.
-	  </p>
+        <p>What requires several separate words in English can thus
+          be expressed as a single extended morphological construction
+          in Japanese. Consequently, the word is not necessarily a
+          comparable unit across languages.
+        </p>
+      </section>
 
-	  <p>For example:</p>
+      <section id="sentence-structure">
+        <h2>Sentence Structure</h2>
 
-	  <ul>
+        <section id="case-marking-and-word-order">
+          <h2>Case Marking by Particles and Relatively Flexible Word Order</h2>
+
+          <p>Japanese uses particles following noun phrases to
+            indicate their grammatical relationships to the predicate.
+            The interpretation of a sentence therefore depends less on the
+            order of noun phrases than it does in English.
+          </p>
+
+          <p>For example:</p>
+
+          <ul>
             <li>
               <span lang="ja">トムがメアリーを呼んだ</span> — Tom
               + <i lang="ja-Latn">ga</i> / Mary + <i lang="ja-Latn">o</i> / called.
@@ -151,164 +158,178 @@
               <span lang="ja">メアリーをトムが呼んだ</span>
               — Mary + <i lang="ja-Latn">o</i> / Tom + <i lang="ja-Latn">ga</i> / called.
             </li>
-	  </ul>
+          </ul>
 
-	  <p>Both sentences mean "Tom called Mary," although their
-        information structure and emphasis may differ.
-	  </p>
+          <p>Both sentences mean "Tom called Mary," although their
+            information structure and emphasis may differ.
+          </p>
 
-	  <p>In English, reversing the positions of Tom and Mary
-        normally changes who called whom. In Japanese, the particles
-        preserve the grammatical relationships despite the change in
-        word order.
-	  </p>
-	</li>
+          <p>In English, reversing the positions of Tom and Mary
+            normally changes who called whom. In Japanese, the particles
+            preserve the grammatical relationships despite the change in
+            word order.
+          </p>
+        </section>
 
-	<li id="prenominal-modifier-clauses">
-	  <p><strong>Prenominal modifier clauses</strong></p>
-	  <p>In Japanese, a clause modifying a noun precedes that
-	  noun.
-	  </p>
+        <section id="prenominal-modifier-clauses">
+          <h2>Prenominal Modifier Clauses</h2>
 
-	  <p>
+          <p>In Japanese, a clause modifying a noun precedes that
+            noun.
+          </p>
+
+          <p>
             Consider the English expression:
             "The book that Tom bought yesterday."
-	  </p>
+          </p>
 
-	  <p>In Japanese, this is:</p>
+          <p>In Japanese, this is:</p>
 
-	  <p lang="ja">トムが昨日買った本</p>
+          <p lang="ja">トムが昨日買った本</p>
 
-	  <p>Its approximate word order is:</p>
+          <p>Its approximate word order is:</p>
 
-	  <p>[Tom + <i lang="ja-Latn">ga</i> / yesterday / bought] book.</p>
+          <p>[Tom + <i lang="ja-Latn">ga</i> / yesterday / bought] book.</p>
 
-	  <p>In English, readers encounter the head noun "book" before
-        the modifying clause. In Japanese, readers encounter the
-        entire modifying clause before reaching the head noun.
-	  </p>
+          <p>In English, readers encounter the head noun "book" before
+            the modifying clause. In Japanese, readers encounter the
+            entire modifying clause before reaching the head noun.
+          </p>
 
-	  <p>
+          <p>
             When a modifying clause is long or complex, Japanese readers
             may need to retain a substantial amount of information
             before discovering what the clause modifies.
             This characteristic is particularly relevant to requirements
             for clear and understandable language.
-	  </p>
-	</li>
+          </p>
+        </section>
 
-	<li id="predicate-final-structure">
-	  <p><strong>Predicate-final structure</strong></p>
+        <section id="predicate-final-structure">
+          <h2>Predicate-Final Structure</h2>
 
-	  <p>
+          <p>
             In Japanese, the predicate normally occurs at the end of a
             clause. The predicate may express an action, a state, or a
             property.
-	  </p>
+          </p>
 
-	  <p>For example, the English sentence:</p>
+          <p>For example, the English sentence:</p>
 
-	  <p>"Tom did not buy the book that Mary recommended."</p>
+          <p>"Tom did not buy the book that Mary recommended."</p>
 
-	  <p>has the following Japanese equivalent:</p>
+          <p>has the following Japanese equivalent:</p>
 
-	  <p lang="ja">トムはメアリーが勧めた本を買わなかった。</p>
+          <p lang="ja">トムはメアリーが勧めた本を買わなかった。</p>
 
-	  <p>Its approximate structure is:</p>
+          <p>Its approximate structure is:</p>
 
-	  <p>
+          <p>
             Tom + topic marker / [Mary recommended] book + object marker /
             buy + negation + past tense.
-	  </p>
+          </p>
 
-	  <p>
+          <p>
             The reader encounters the participants and other elements
             of the clause before encountering the main predicate.
             Information such as whether the action actually occurred
             may not become available until near the end of the
             sentence.
-      </p>
+          </p>
 
-	  <p>
+          <p>
             In long sentences, maintaining a clear relationship
             between the predicate and the elements that depend on it
             is therefore particularly important.
-	  </p>
-	</li>
+          </p>
+        </section>
 
-	<li id="clause-chaining">
-	  <p><strong>Clause chaining</strong></p>
+        <section id="clause-chaining">
+          <h2>Clause Chaining</h2>
 
-	  <p>
+          <p>
             Japanese allows multiple clauses to be connected using
             conjunctive particles or non-final forms of predicates.
             The relationship between successive clauses is not always
             explicitly indicated.
-	  </p>
+          </p>
 
-	  <p>For example:</p>
+          <p>For example:</p>
 
-	  <p lang="ja">雨が降って、道がぬれて、車が滑った。</p>
+          <p lang="ja">雨が降って、道がぬれて、車が滑った。</p>
 
-	  <p>An approximate structural translation is:</p>
+          <p>An approximate structural translation is:</p>
 
-	  <p>"Rain falling, the road becoming wet, the car skidded."</p>
+          <p>"Rain falling, the road becoming wet, the car skidded."</p>
 
-	  <p>
+          <p>
             Depending on the context, the relationships between these
             events may be interpreted as temporal or causal.
             A more explicit English rendering might be:
-	  </p>
+          </p>
 
-	  <p>
+          <p>
             "It rained, so the road became wet, and consequently
             the car skidded."
-	  </p>
+          </p>
 
-	  <p>
+          <p>
             Long chains of clauses of this kind can make it difficult
             for readers to identify the relationships between events
             or propositions. This characteristic is relevant to
             requirements for clear language.
-	  </p>
-	</li>
+          </p>
+        </section>
+      </section>
 
-	<li id="mora">
-	  <p><strong>Mora as a phonological unit</strong></p>
+      <section id="bunsetsu">
+        <h2>Units Between the Word and the Sentence: <span lang="ja-Latn">Bunsetsu</span></h2>
 
-	  <p>
-            The mora is an important unit of Japanese phonological
-            structure and rhythm. It is distinct from the syllable.
-	  </p>
+        <p>Japanese has a grammatical unit called <em lang="ja-Latn">bunsetsu</em>,
+          which typically consists of a lexical element followed by zero
+          or more grammatical elements, such as particles and auxiliary
+          elements.
+        </p>
 
-	  <p>
-            For example, the Japanese word
-            <span lang="ja">きって</span>
-            (<i lang="ja-Latn">kitte</i>, meaning "postage stamp") has two syllables
-            but three morae:
-	  </p>
+        <p>For example, the Japanese sentence meaning "Tom bought a
+          book yesterday" consists of four <span lang="ja-Latn">bunsetsu</span>:
+        </p>
 
-	  <ul>
-            <li><span lang="ja">き</span> — <i lang="ja-Latn">ki</i></li>
-            <li>
-              <span lang="ja">っ</span>
-              — the first part of the doubled consonant
-            </li>
-            <li><span lang="ja">て</span> — <i lang="ja-Latn">te</i></li>
-	  </ul>
+        <ul>
+          <li>
+            <span lang="ja">トムは</span> (<i lang="ja-Latn">Tom-wa</i>)
+            — Tom + topic marker
+          </li>
+          <li>
+            <span lang="ja">昨日</span> (<i lang="ja-Latn">kinō</i>)
+            — yesterday
+          </li>
+          <li>
+            <span lang="ja">本を</span> (<i lang="ja-Latn">hon-o</i>)
+            — book + object marker
+          </li>
+          <li>
+            <span lang="ja">買った</span> (<i lang="ja-Latn">katta</i>)
+            — bought
+          </li>
+        </ul>
 
-	  <p>
-            Similarly, the word <span lang="ja">ほん</span>
-            (<i lang="ja-Latn">hon</i>, meaning "book") has one syllable but two morae.
-	  </p>
+        <p>Although some of these units contain more than one
+          grammatical element, each forms a relatively coherent unit in
+          reading. For certain accessibility purposes, such as text
+          segmentation and synchronized highlighting during speech
+          rendering, <span lang="ja-Latn">bunsetsu</span> may be more appropriate than individual
+          words.
+        </p>
+      </section>
 
-	  <p>
-            Phonological units relevant to reading acquisition and
-            reading difficulties in Japanese are therefore not
-            necessarily the same as those relevant to other languages.
-	  </p>
-	</li>
-      </ul>
+      <section id="honorifics-and-register">
+        <h2>Honorifics and Register</h2>
+      </section>
+
+      <section id="omission-of-arguments">
+        <h2>Omission of Arguments</h2>
+      </section>
     </section>
     <section id="japanese-writing-system">
       <h2>Accessibility-Relevant Characteristics of the Japanese Writing System</h2>
@@ -316,14 +337,6 @@
     <section id="accessibility-relevant-characteristics-of-japanese">
       <h2>Accessibility-Relevant Characteristics of Japanese</h2>
       <p>The following characteristics of Japanese have significant implications for accessibility.</p>
-      <section id="bunsetsu">
-        <h2><span lang="ja-Latn">Bunsetsu</span></h2>
-        <p>A <span lang="ja-Latn">bunsetsu</span> is a grammatical unit consisting of a lexical word followed by zero or more grammatical elements. For example, the Japanese sentence <em lang="ja">トムはメアリーが好きだ</em> consists of three <span lang="ja-Latn">bunsetsu</span>: <em lang="ja">トムは</em>, <em lang="ja">メアリーが</em>, and <em lang="ja">好きだ</em>. The lexical words are <em lang="ja">トム</em>, <em lang="ja">メアリー</em>, and <em lang="ja">好き</em>, while <em lang="ja">は</em>, <em lang="ja">が</em>, and <em lang="ja">だ</em> are grammatical elements.</p>
-        <p>If the grammatical elements are removed, the sentence becomes <em lang="ja">トム メアリー 好き</em>, making it impossible to determine who likes whom.</p>
-        <p>The order of <span lang="ja-Latn">bunsetsu</span> can also change. For example, <em lang="ja">メアリーがトムは好きだ</em> has essentially the same meaning as <em lang="ja">トムはメアリーが好きだ</em>. Although the order of the <span lang="ja-Latn">bunsetsu</span> is different, the particles <em lang="ja">は</em> and <em lang="ja">が</em> still identify the grammatical relationships.</p>
-        <p><span lang="ja-Latn">Bunsetsu</span> plays a central role in Japanese reading and is often a more useful unit than the word for accessibility purposes.</p>
-        <p>Note: Korean eojeol is similar to <span lang="ja-Latn">bunsetsu</span>.</p>
-      </section>
       <section id="kanji-and-kana">
         <h2>Kanji and Kana</h2>
         <p>Modern Japanese uses a combination of kanji, hiragana, and katakana. These scripts have different linguistic functions and present different accessibility challenges for different users.</p>
